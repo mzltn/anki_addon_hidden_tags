@@ -1,0 +1,1 @@
+# anki_addon_hidden_tags
