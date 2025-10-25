@@ -2,8 +2,8 @@ FILES += __init__.py
 FILES += manifest.json
 FILES += config.json
 FILES += COPYRIGHT
-FILES += LICENSE.txt
-FILES += README
+FILES += LICENSE
+FILES += README.md
 
 all: HiddenTags.ankiaddon
 
